@@ -10,12 +10,12 @@ website: [ddawnlll.github.io/ddawnlll](https://ddawnlll.github.io/ddawnlll/) · 
 what i pushed to most recently. public repos only, updated every night.
 
 <!-- now:start -->
+- `2026-11-30` [ddesktop](https://github.com/ddawnlll/ddesktop) — Single-process, single-thread Wayland desktop in Goose + thin C wlroots/GPU layer (c)
 - `2026-11-29` [quill-browser](https://github.com/ddawnlll/quill-browser) (python)
 - `2026-11-28` [bar](https://github.com/ddawnlll/bar) — Native Wayland panel, activity monitor, and settings utility in Goose and C (c)
 - `2026-11-28` [tao-spotify](https://github.com/ddawnlll/tao-spotify) — A CSS-only Spicetify theme: warm charcoal, parchment, and muted gold. (css)
 - `2026-11-27` [ziran](https://github.com/ddawnlll/ziran) — JCode Mobile: React Native companion for JCode on a remote VPS (html)
 - `2026-11-26` [pu](https://github.com/ddawnlll/pu) (go)
-- `2026-11-16` [FeatherNote](https://github.com/ddawnlll/FeatherNote) — Single-owner, server-rendered notes service in Zig + SQLite with FTS5 search and zero mandatory JavaScript (zig)
 <!-- now:end -->
 
 ## numbers
@@ -25,7 +25,7 @@ counted by [a small python script](scripts/update.py) in this repo, not a widget
 <!-- numbers:start -->
 ```
 last 365 days
-  commits ................... 499
+  commits ................... 511
   pull requests ............. 331
   issues opened ............. 1,268
   code reviews .............. 10
@@ -35,10 +35,9 @@ all time
   prs opened / merged ....... 331 / 234
   issues resolved ........... 889
   prs to other projects ..... 8 (5 merged)
-  public repos .............. 63
+  public repos .............. 64
 
 contributions per month
-  2025-12                           2
   2026-01                           10
   2026-02                           0
   2026-03                           3
@@ -49,9 +48,10 @@ contributions per month
   2026-08  ###############          348
   2026-09  ########                 177
   2026-10  ################         362
-  2026-11  #######################  538
+  2026-11  #######################  539
+  2026-12  #                        12
 
-updated 2026-11-30 utc
+updated 2026-12-01 utc
 ```
 <!-- numbers:end -->
 
