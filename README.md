@@ -10,12 +10,12 @@ website: [ddawnlll.github.io/ddawnlll](https://ddawnlll.github.io/ddawnlll/) · 
 what i pushed to most recently. public repos only, updated every night.
 
 <!-- now:start -->
+- `2026-12-06` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (goose)
 - `2026-12-03` [ziran](https://github.com/ddawnlll/ziran) — JCode Mobile: React Native companion for JCode on a remote VPS (html)
 - `2026-11-30` [ddesktop](https://github.com/ddawnlll/ddesktop) — Single-process, single-thread Wayland desktop in Goose + thin C wlroots/GPU layer (c)
 - `2026-11-29` [quill-browser](https://github.com/ddawnlll/quill-browser) (python)
 - `2026-11-28` [bar](https://github.com/ddawnlll/bar) — Native Wayland panel, activity monitor, and settings utility in Goose and C (c)
 - `2026-11-28` [tao-spotify](https://github.com/ddawnlll/tao-spotify) — A CSS-only Spicetify theme: warm charcoal, parchment, and muted gold. (css)
-- `2026-11-26` [pu](https://github.com/ddawnlll/pu) (go)
 <!-- now:end -->
 
 ## numbers
@@ -25,17 +25,17 @@ counted by [a small python script](scripts/update.py) in this repo, not a widget
 <!-- numbers:start -->
 ```
 last 365 days
-  commits ................... 512
-  pull requests ............. 332
-  issues opened ............. 1,268
+  commits ................... 534
+  pull requests ............. 339
+  issues opened ............. 1,299
   code reviews .............. 10
   private contributions ..... 0
 
 all time
-  prs opened / merged ....... 332 / 235
-  issues resolved ........... 889
+  prs opened / merged ....... 339 / 242
+  issues resolved ........... 919
   prs to other projects ..... 8 (5 merged)
-  public repos .............. 64
+  public repos .............. 65
 
 contributions per month
   2026-01                           10
@@ -49,9 +49,9 @@ contributions per month
   2026-09  ########                 177
   2026-10  ################         362
   2026-11  #######################  539
-  2026-12  #                        14
+  2026-12  ###                      75
 
-updated 2026-12-05 utc
+updated 2026-12-06 utc
 ```
 <!-- numbers:end -->
 
