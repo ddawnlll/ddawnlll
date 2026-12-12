@@ -10,7 +10,7 @@ website: [ddawnlll.github.io/ddawnlll](https://ddawnlll.github.io/ddawnlll/) · 
 what i pushed to most recently. public repos only, updated every night.
 
 <!-- now:start -->
-- `2026-12-11` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
+- `2026-12-12` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
 - `2026-12-09` [ziran](https://github.com/ddawnlll/ziran) — JCode Mobile: React Native companion for JCode on a remote VPS (html)
 - `2026-11-30` [ddesktop](https://github.com/ddawnlll/ddesktop) — Single-process, single-thread Wayland desktop in Goose + thin C wlroots/GPU layer (c)
 - `2026-11-29` [quill-browser](https://github.com/ddawnlll/quill-browser) (python)
@@ -25,14 +25,14 @@ counted by [a small python script](scripts/update.py) in this repo, not a widget
 <!-- numbers:start -->
 ```
 last 365 days
-  commits ................... 721
-  pull requests ............. 415
-  issues opened ............. 1,379
+  commits ................... 729
+  pull requests ............. 417
+  issues opened ............. 1,382
   code reviews .............. 15
   private contributions ..... 0
 
 all time
-  prs opened / merged ....... 415 / 314
+  prs opened / merged ....... 417 / 317
   issues resolved ........... 953
   prs to other projects ..... 8 (5 merged)
   public repos .............. 65
@@ -49,9 +49,9 @@ contributions per month
   2026-09  ########                 177
   2026-10  ################         362
   2026-11  #######################  539
-  2026-12  ##################       423
+  2026-12  ###################      436
 
-updated 2026-12-11 utc
+updated 2026-12-12 utc
 ```
 <!-- numbers:end -->
 
