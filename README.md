@@ -106,7 +106,7 @@ turkish (native), english (fluent), german (conversational).
 
 ## contact
 
-email dawl_ll@proton.me · matrix @dawn_ll:matrix.org · discord ninetyninetyeight
+email yusufalikaraca23@gmail.com · matrix @dawn_ll:matrix.org · discord ninetyninetyeight
 · [youtube](https://youtube.com/@xfxpositions) · [codeberg](https://codeberg.org/dawn_ll/)
 
 ## a note
