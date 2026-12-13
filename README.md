@@ -10,12 +10,12 @@ website: [ddawnlll.dawnll.duckdns.org](https://ddawnlll.dawnll.duckdns.org/) · 
 what i pushed to most recently. public repos only, updated every night.
 
 <!-- now:start -->
-- `2026-12-12` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
+- `2026-12-13` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
+- `2026-12-13` [tishina](https://github.com/ddawnlll/tishina) — TISHINA rice — CachyOS + GNOME 51 Wayland, foot+tmux, Drift/Нигде CSS-reskinned apps, procedural Soviet-brutalist artwork. Minimum runtime noise, maximum meaning. (python)
 - `2026-12-09` [ziran](https://github.com/ddawnlll/ziran) — JCode Mobile: React Native companion for JCode on a remote VPS (html)
 - `2026-11-30` [ddesktop](https://github.com/ddawnlll/ddesktop) — Single-process, single-thread Wayland desktop in Goose + thin C wlroots/GPU layer (c)
 - `2026-11-29` [quill-browser](https://github.com/ddawnlll/quill-browser) (python)
 - `2026-11-28` [bar](https://github.com/ddawnlll/bar) — Native Wayland panel, activity monitor, and settings utility in Goose and C (c)
-- `2026-11-28` [tao-spotify](https://github.com/ddawnlll/tao-spotify) — A CSS-only Spicetify theme: warm charcoal, parchment, and muted gold. (css)
 <!-- now:end -->
 
 ## numbers
@@ -25,17 +25,17 @@ counted by [a small python script](scripts/update.py) in this repo, not a widget
 <!-- numbers:start -->
 ```
 last 365 days
-  commits ................... 729
-  pull requests ............. 417
-  issues opened ............. 1,382
+  commits ................... 767
+  pull requests ............. 435
+  issues opened ............. 1,384
   code reviews .............. 15
   private contributions ..... 0
 
 all time
-  prs opened / merged ....... 417 / 317
-  issues resolved ........... 953
+  prs opened / merged ....... 435 / 334
+  issues resolved ........... 962
   prs to other projects ..... 8 (5 merged)
-  public repos .............. 65
+  public repos .............. 66
 
 contributions per month
   2026-01                           10
@@ -49,9 +49,9 @@ contributions per month
   2026-09  ########                 177
   2026-10  ################         362
   2026-11  #######################  539
-  2026-12  ###################      436
+  2026-12  #####################    495
 
-updated 2026-12-12 utc
+updated 2026-12-13 utc
 ```
 <!-- numbers:end -->
 
