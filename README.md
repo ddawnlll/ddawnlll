@@ -3,7 +3,7 @@ between me and an ai agent. whatever rabbit hole i fall into that week.
 
 based in türkiye. open to remote work or relocating (germany).
 
-website: [ddawnlll.github.io/ddawnlll](https://ddawnlll.github.io/ddawnlll/) · [türkçe](https://ddawnlll.github.io/ddawnlll/tr/) — one html file per language, no javascript.
+website: [ddawnlll.dawnll.duckdns.org](https://ddawnlll.dawnll.duckdns.org/) · [türkçe](https://ddawnlll.dawnll.duckdns.org/tr/) — one html file per language, no javascript.
 
 ## now
 
