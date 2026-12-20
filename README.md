@@ -10,7 +10,7 @@ website: [ddawnlll.dawnll.duckdns.org](https://ddawnlll.dawnll.duckdns.org/) · 
 what i pushed to most recently. public repos only, updated every night.
 
 <!-- now:start -->
-- `2026-12-18` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
+- `2026-12-19` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
 - `2026-12-18` [cpu](https://github.com/ddawnlll/cpu) — 8 bit cpu written by hand (goose)
 - `2026-12-13` [tishina](https://github.com/ddawnlll/tishina) — TISHINA rice — CachyOS + GNOME 51 Wayland, foot+tmux, Drift/Нигде CSS-reskinned apps, procedural Soviet-brutalist artwork. Minimum runtime noise, maximum meaning. (python)
 - `2026-12-09` [ziran](https://github.com/ddawnlll/ziran) — JCode Mobile: React Native companion for JCode on a remote VPS (html)
@@ -25,17 +25,17 @@ counted by [a small python script](scripts/update.py) in this repo, not a widget
 <!-- numbers:start -->
 ```
 last 365 days
-  commits ................... 786
-  pull requests ............. 447
-  issues opened ............. 1,394
+  commits ................... 799
+  pull requests ............. 455
+  issues opened ............. 1,395
   code reviews .............. 15
   private contributions ..... 0
 
 all time
-  prs opened / merged ....... 447 / 341
+  prs opened / merged ....... 455 / 345
   issues resolved ........... 977
   prs to other projects ..... 8 (5 merged)
-  public repos .............. 67
+  public repos .............. 68
 
 contributions per month
   2026-01                           10
@@ -49,9 +49,9 @@ contributions per month
   2026-09  ########                 177
   2026-10  ################         362
   2026-11  #######################  539
-  2026-12  #######################  537
+  2026-12  ######################## 560
 
-updated 2026-12-19 utc
+updated 2026-12-20 utc
 ```
 <!-- numbers:end -->
 
