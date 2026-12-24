@@ -10,12 +10,12 @@ website: [ddawnlll.dawnll.duckdns.org](https://ddawnlll.dawnll.duckdns.org/) · 
 what i pushed to most recently. public repos only, updated every night.
 
 <!-- now:start -->
+- `2026-12-24` [dolmetscher](https://github.com/ddawnlll/dolmetscher) — Real-time German-to-Turkish subtitle overlay for Discord calls on Windows (swift)
+- `2026-12-23` [pi-visualize](https://github.com/ddawnlll/pi-visualize) — Rich terminal and browser visualizations for Pi and Pi-Bolt: charts, tables, progress, Mermaid, D2, LaTeX, SVG/HTML, images, artifacts, streaming fences. (typescript)
+- `2026-12-23` [pi-vgui](https://github.com/ddawnlll/pi-vgui) — Olive green and gold, straight out of 2004. A VGUI-inspired theme for the Pi coding agent.
+- `2026-12-23` [pi-vgui-ember](https://github.com/ddawnlll/pi-vgui-ember) — Olive green and gold, straight out of 2004. A VGUI-inspired theme for the Pi coding agent.
 - `2026-12-19` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
 - `2026-12-18` [cpu](https://github.com/ddawnlll/cpu) — 8 bit cpu written by hand (goose)
-- `2026-12-13` [tishina](https://github.com/ddawnlll/tishina) — TISHINA rice — CachyOS + GNOME 51 Wayland, foot+tmux, Drift/Нигде CSS-reskinned apps, procedural Soviet-brutalist artwork. Minimum runtime noise, maximum meaning. (python)
-- `2026-12-09` [ziran](https://github.com/ddawnlll/ziran) — JCode Mobile: React Native companion for JCode on a remote VPS (html)
-- `2026-11-30` [ddesktop](https://github.com/ddawnlll/ddesktop) — Single-process, single-thread Wayland desktop in Goose + thin C wlroots/GPU layer (c)
-- `2026-11-29` [quill-browser](https://github.com/ddawnlll/quill-browser) (python)
 <!-- now:end -->
 
 ## numbers
@@ -25,17 +25,17 @@ counted by [a small python script](scripts/update.py) in this repo, not a widget
 <!-- numbers:start -->
 ```
 last 365 days
-  commits ................... 799
-  pull requests ............. 455
+  commits ................... 806
+  pull requests ............. 456
   issues opened ............. 1,395
   code reviews .............. 15
   private contributions ..... 0
 
 all time
-  prs opened / merged ....... 455 / 345
+  prs opened / merged ....... 456 / 346
   issues resolved ........... 977
   prs to other projects ..... 8 (5 merged)
-  public repos .............. 69
+  public repos .............. 73
 
 contributions per month
   2026-01                           10
@@ -44,14 +44,14 @@ contributions per month
   2026-04  #                        31
   2026-05                           8
   2026-06  ######                   138
-  2026-07  ######################## 555
+  2026-07  #######################  555
   2026-08  ###############          348
-  2026-09  ########                 177
+  2026-09  #######                  177
   2026-10  ###############          362
   2026-11  #######################  539
-  2026-12  ######################## 561
+  2026-12  ######################## 573
 
-updated 2026-12-23 utc
+updated 2026-12-24 utc
 ```
 <!-- numbers:end -->
 
