@@ -2,181 +2,90 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#fbf1c7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#282828" media="(prefers-color-scheme: dark)">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ddawnlll</title>
-<meta name="description" content="derleyiciler, kernel'lar, trading altyapısı ve agent araçları. türkiye'de yaşıyorum.">
-<link rel="alternate" hreflang="en" href="https://ddawnlll.github.io/ddawnlll/">
-<link rel="alternate" hreflang="tr" href="https://ddawnlll.github.io/ddawnlll/tr/">
-<link rel="alternate" hreflang="x-default" href="https://ddawnlll.github.io/ddawnlll/">
-<style>
-:root {
-  color-scheme: light dark;
-  --bg: #fbf1c7; --fg: #3c3836; --muted: #7c6f64; --rule: #d5c4a1;
-  --link: #076678; --visited: #8f3f71; --accent: #af3a03; --code: #ebdbb2;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #282828; --fg: #ebdbb2; --muted: #a89984; --rule: #504945;
-    --link: #83a598; --visited: #d3869b; --accent: #fe8019; --code: #3c3836;
-  }
-}
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body {
-  max-width: 40em; margin: 0 auto;
-  padding: 1.5em max(1em, env(safe-area-inset-right)) 3em max(1em, env(safe-area-inset-left));
-  background: var(--bg); color: var(--fg);
-  font: 17px/1.6 Georgia, "Times New Roman", serif;
-  overflow-wrap: break-word;
-}
-a { color: var(--link); text-underline-offset: .15em; }
-a:visited { color: var(--visited); }
-a:hover { color: var(--accent); }
-h1 { font-size: 1.6em; margin: .2em 0 .6em; }
-h2 { font-size: 1em; margin: 2.2em 0 .6em; color: var(--accent); }
-hr { border: 0; border-top: 1px solid var(--rule); margin: 1.6em 0; }
-ul { padding-left: 1.3em; }
-li { margin: .35em 0; }
-pre, code, small { font: 14px/1.45 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
-pre { background: var(--code); padding: .8em 1em; overflow-x: auto; border-radius: 3px; }
-small { color: var(--muted); }
-nav { display: flex; flex-wrap: wrap; gap: .2em 1em; }
-nav a { padding: .35em 0; }
-.lang { float: right; font: 14px ui-monospace, Menlo, Consolas, monospace; }
-::selection { background: var(--accent); color: var(--bg); }
-@media (max-width: 30em) {
-  body { font-size: 16px; padding-top: 1em; }
-  pre, code, small { font-size: 12.5px; }
-  pre { margin-left: -.4em; margin-right: -.4em; }
-}
-@media print { body { background: #fff; color: #000; } a { color: #000; } }
-</style>
+<meta name="claude:search" content="Personal website of a programmer, in English and Turkish. A blue-green Chinese handscroll of a man watching geese unrolls as you scroll, above short notes, project lists and a year of contributions drawn as a ridge on malachite green.">
+<meta name="description" content="derleyiciler, kernel’lar, trading altyapısı ve agent araçları. türkiye.">
+<meta name="theme-color" content="#1b483d">
+<link rel="preload" href="../alegreya-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
-
-<a class="lang" href="../" hreflang="en" lang="en">english</a>
-
+<a class="skip" href="#main">içeriğe geç</a>
+<header>
 <h1>ddawnlll</h1>
+<a href="../index.html" hreflang="en" lang="en">english</a>
+</header>
 
-<p>kod yazıyorum. derleyiciler, kernel'lar, trading altyapısı ve benimle bir ai agent arasında duran araçlar. o hafta hangi tavşan deliğine düşersem.</p>
+<figure class="painting">
+<div class="scroll"><img src="../geese.webp" srcset="../geese-small.webp 2186w, ../geese.webp 3782w" sizes="max(260vh, 100vw)" width="3782" height="934" fetchpriority="high" alt="Mavi-yeşil bir el tomarı. Solda ağaçlar ve bir köşk; beyaz giysili bir adam korkuluğa yaslanmış, önündeki açık suda iki kaz yüzüyor; karşı kıyıda mavi ve yeşil dağlar."></div>
+<figcaption>Qian Xuan, <cite>Kazları seyreden Wang Xizhi</cite>, 1295 civarı. Rivayete göre Wang, bir Taocu için Daode Jing’i elle yazmış, karşılığında da kazlarını almış. Bu site <a href="https://ddawnlll.dawnll.duckdns.org/out/c6f7fce2">Goose</a> ile yazıldı.</figcaption>
+</figure>
 
-<p>türkiye'deyim. remote çalışmaya ya da taşınmaya (almanya) açığım. türkçe, ingilizce, biraz almanca.</p>
+<main id="main">
+<section class="who">
+<p class="intro">kod yazıyorum. derleyiciler, kernel’lar, trading altyapısı ve benimle bir ai agent arasında duran araçlar. o hafta hangi tavşan deliğine düşersem.</p>
+<p>türkiye’deyim. türkçe, ingilizce, biraz almanca. remote çalışmaya ya da taşınmaya (almanya) açığım. kodlarım <a href="https://github.com/ddawnlll">github</a> ve <a href="https://codeberg.org/dawn_ll/">codeberg</a>’de, videolarım <a href="https://youtube.com/@xfxpositions">youtube</a>’da.</p>
+</section>
 
-<nav>
-<a href="https://github.com/ddawnlll">github</a>
-<a href="https://codeberg.org/dawn_ll/">codeberg</a>
-<a href="https://youtube.com/@xfxpositions">youtube</a>
-<a href="mailto:yusufalikaraca23@gmail.com">e-posta</a>
-</nav>
+<div class="pair">
+<section class="think">
+<h2>sadelik iyidir</h2>
+<p>wu wei, zorlamadan hareket etmek. bir şeyin doğasına uygun olanı yapmak, ihtiyacı olmayanı dışarıda bırakmak. sadelik bir amaç değil, doğallığın sonucudur.</p>
+<p>kodda bunun karşılığı daha az kod: az bağımlılık, düşük kaynak tüketimi, yalnızca gerektiği kadar karmaşıklık. bunu <a href="https://ddawnlll.dawnll.duckdns.org/out/0b27fdb6">tiny c compiler</a>, <a href="https://ddawnlll.dawnll.duckdns.org/out/c9852d26">ponytail</a> ve goose’dan öğreniyorum.</p>
+<p>bir de: flash modeller “pro” olanlardan her zaman daha iyidir.</p>
+<p>devamı <a href="https://ddawnlll.dawnll.duckdns.org/writing/wu-wei/">sadelik iyidir</a> yazısında.</p>
+</section>
 
-<hr>
-
-<h2>şimdi</h2>
-
-<p>en son push ettiklerim:</p>
-
+<section>
+<h2>ne inşa ediyorum</h2>
 <!-- now:start -->
-<ul>
-<li><a href="https://github.com/ddawnlll/trade">trade</a> — Binance USDT-M perpetuals research &amp; read-only paper-trading engine (Python &gt;=3.12, PyTorch). Zero live orders, zero API keys, sealed final slice. Phases 0-12 audited research with verified backtest parity. <small>python, 2026-12-26</small></li>
-<li><a href="https://github.com/ddawnlll/dolmetscher">dolmetscher</a> — Real-time German-to-Turkish subtitle overlay for Discord calls on Windows <small>swift, 2026-12-24</small></li>
-<li><a href="https://github.com/ddawnlll/pi-visualize">pi-visualize</a> — Rich terminal and browser visualizations for Pi and Pi-Bolt: charts, tables, progress, Mermaid, D2, LaTeX, SVG/HTML, images, artifacts, streaming fences. <small>typescript, 2026-12-23</small></li>
-<li><a href="https://github.com/ddawnlll/pi-vgui">pi-vgui</a> — Olive green and gold, straight out of 2004. A VGUI-inspired theme for the Pi coding agent. <small>2026-12-23</small></li>
-<li><a href="https://github.com/ddawnlll/pi-vgui-ember">pi-vgui-ember</a> — Olive green and gold, straight out of 2004. A VGUI-inspired theme for the Pi coding agent. <small>2026-12-23</small></li>
-<li><a href="https://github.com/ddawnlll/hokka-browser">hokka-browser</a> — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR <small>html, 2026-12-19</small></li>
+<ul class="now">
+<li><a href="https://github.com/ddawnlll/trade">trade</a> <span>binance perpetual’ları için araştırma ve kâğıt üstünde trading. canlı emir yok, api anahtarı yok.</span> <time datetime="2026-12-28">28 ara</time></li>
+<li><a href="https://github.com/ddawnlll/hokka-browser">hokka</a> <span>ram’i dikkatli kullanan bir web tarayıcısı.</span> <time datetime="2026-12-28">28 ara</time></li>
+<li><a href="https://github.com/ddawnlll/anttos">anttos</a> <span>kaynağı okunsun diye yazılan bir reactos fork’u.</span> <time datetime="2026-12-27">27 ara</time></li>
+<li><a href="https://github.com/ddawnlll/dolmetscher">dolmetscher</a> <span>almanca discord görüşmelerine canlı türkçe altyazı.</span> <time datetime="2026-12-24">24 ara</time></li>
+<li><a href="https://github.com/ddawnlll/pi-visualize">pi-visualize</a> <span>pi kod agent’ının içinde grafik, diyagram ve latex.</span> <time datetime="2026-12-23">23 ara</time></li>
+<li><a href="https://github.com/ddawnlll/pi-vgui">pi-vgui</a> <span>pi için zeytin yeşili ve altın bir tema, 2004’ten çıkma.</span> <time datetime="2026-12-23">23 ara</time></li>
 </ul>
 <!-- now:end -->
+</section>
+</div>
 
+<section>
 <h2>yaptıklarım</h2>
-
-<p>düşük seviye</p>
-<ul>
-<li><a href="https://codeberg.org/dawn_ll/hhcc">hhcc</a> — holy holy c derleyicisi. python + llvmlite.</li>
-<li><a href="https://codeberg.org/dawn_ll/hapl">hapl</a> — her hesaplama varlığının anlamsal olarak birbiriyle ilişkili olduğu bir dil.</li>
-<li><a href="https://codeberg.org/dawn_ll/riscv-kernel-development-tutorials">risc-v kernel dersleri</a> — riscv64 kernel geliştirme, yazılı ve videolu anlatım.</li>
-<li><a href="https://codeberg.org/dawn_ll/templede">templede</a> — wayland masaüstü ortamı.</li>
-<li><a href="https://codeberg.org/dawn_ll/quadcast2-linux-driver">qc2-linux</a> — quadcast 2 mikrofonu için usb arka ışık sürücüsü.</li>
-<li><a href="https://github.com/ddawnlll/raycord">raycord</a> — p2p masaüstü sohbet. rust, raylib, tokio.</li>
+<ul class="built">
+<li><a href="https://codeberg.org/dawn_ll/hhcc">hhcc</a> <span>holy holy c derleyicisi. python ve llvmlite.</span></li>
+<li><a href="https://codeberg.org/dawn_ll/hapl">hapl</a> <span>her hesaplama varlığının anlamsal olarak birbirine bağlı olduğu bir dil.</span></li>
+<li><a href="https://codeberg.org/dawn_ll/riscv-kernel-development-tutorials">risc-v kernel</a> <span>riscv64 kernel geliştirme, yazılı ve videolu.</span></li>
+<li><a href="https://codeberg.org/dawn_ll/templede">templede</a> <span>bir wayland masaüstü ortamı.</span></li>
+<li><a href="https://codeberg.org/dawn_ll/quadcast2-linux-driver">qc2-linux</a> <span>quadcast 2 mikrofonu için usb arka ışık sürücüsü.</span></li>
+<li><a href="https://github.com/ddawnlll/raycord">raycord</a> <span>p2p masaüstü sohbet. rust, raylib, tokio.</span></li>
+<li><a href="https://github.com/ddawnlll/praxis">praxis</a> <span>bir ai kod agent’ı işi gerçekten bitirdi mi, ona bakar.</span></li>
+<li><a href="https://github.com/ddawnlll/hephaestus">hephaestus</a> <span>her kod tabanı için iyileştirme döngüsü, praxis üstüne kurulu.</span></li>
+<li><a href="https://github.com/ddawnlll/my-claude">my-claude</a> <span>go ile yazılmış claude agent istemcisi.</span></li>
+<li><a href="https://github.com/ddawnlll/v7-engine">v7-engine</a> <span>simülasyon, alpha keşfi, rl policy critic, execution.</span></li>
+<li><a href="https://github.com/ddawnlll/quant-edge-lab">quant-edge-lab</a> <span>edge bulmak (ya da bulamamak) için araştırma laboratuvarı.</span></li>
+<li><a href="https://github.com/ddawnlll/designforge">designforge</a> <span>url gir, yeniden tasarım planı çıksın.</span></li>
+<li><a href="https://github.com/ddawnlll/gebzefiber2">gebzefiber</a> <span>fiber optik tamir işletmesi için site.</span></li>
 </ul>
+<p class="up">başkalarının projelerine de yama gönderiyorum: gosh’a <a href="https://github.com/voidssx1/gosh/pull/19">here-document</a> ve <a href="https://github.com/voidssx1/gosh/pull/18">case</a> desteği, routatic/proxy’ye <a href="https://github.com/routatic/proxy/pull/79">streaming düzeltmeleri</a>, hub’a da birkaç tane.</p>
+</section>
 
-<p>agent araçları</p>
-<ul>
-<li><a href="https://github.com/ddawnlll/praxis">praxis</a> — bir ai kod agent'ının işi gerçekten bitirip bitirmediğini kontrol eder.</li>
-<li><a href="https://github.com/ddawnlll/hephaestus">hephaestus</a> — herhangi bir kod tabanı için iyileştirme döngüsü, praxis üzerine kurulu.</li>
-<li><a href="https://github.com/ddawnlll/my-claude">my-claude</a> — go ile yazılmış claude agent istemcisi.</li>
-</ul>
+<section class="mail">
+<h2>bana yaz</h2>
+<p><a href="mailto:yusufalikaraca23@gmail.com">yusufalikaraca23@gmail.com</a></p>
+<p>matrix @dawn_ll:matrix.org, discord ninetyninetyeight</p>
+</section>
 
-<p>trading</p>
-<ul>
-<li><a href="https://github.com/ddawnlll/v7-engine">v7-engine</a> — simülasyon, alpha keşfi, rl policy critic, execution.</li>
-<li><a href="https://github.com/ddawnlll/quant-edge-lab">quant-edge-lab</a> — edge'i bulmak (ya da bulamamak) için araştırma laboratuvarı.</li>
-</ul>
+<section class="year">
+<h2>bu yıl</h2>
+<p>hafta hafta 2.794 katkı. hazirana kadar sakin, en yükseği temmuzun ikinci haftası.</p>
+<svg viewBox="0 0 1000 300" preserveAspectRatio="none" role="img" aria-label="son 12 ay, haftalık katkı"><path d="M0,300 L0,299 L20,300 L39,298 L59,296 L78,300 L98,300 L118,300 L137,300 L157,300 L176,300 L196,300 L216,299 L235,299 L255,299 L275,290 L294,289 L314,299 L333,298 L353,298 L373,299 L392,300 L412,299 L431,300 L451,300 L471,294 L490,205 L510,193 L529,10 L549,287 L569,300 L588,297 L608,246 L627,254 L647,158 L667,287 L686,275 L706,197 L725,298 L745,300 L765,293 L784,282 L804,151 L824,264 L843,237 L863,233 L882,97 L902,241 L922,236 L941,172 L961,61 L980,251 L1000,256 L1000,300Z"/></svg>
+<ol aria-hidden="true"><li>oca</li><li>şub</li><li>mar</li><li>nis</li><li>may</li><li>haz</li><li>tem</li><li>ağu</li><li>eyl</li><li>eki</li><li>kas</li><li>ara</li></ol>
+</section>
+</main>
 
-<p>web</p>
-<ul>
-<li><a href="https://github.com/ddawnlll/designforge">designforge</a> — url gir, yeniden tasarım planı çıksın.</li>
-<li><a href="https://ddawnlll.github.io/gebzefiber2/">gebzefiber</a> — fiber optik tamir işletmesi için site.</li>
-</ul>
-
-<h2>sayılar</h2>
-
-<!-- numbers:start -->
-<pre>son 365 gün
-  commit .................... 807
-  pull request .............. 462
-  açılan issue .............. 1,406
-  code review ............... 15
-  private katkı ............. 0
-
-tüm zamanlar
-  açılan / merge pr ......... 462 / 346
-  çözülen issue ............. 977
-  başka projelere pr ........ 8 (5 merge)
-  public repo ............... 75
-
-aylık katkı
-  2026-01                           10
-  2026-02                           0
-  2026-03                           3
-  2026-04  #                        31
-  2026-05                           8
-  2026-06  ######                   138
-  2026-07  ######################   555
-  2026-08  ##############           348
-  2026-09  #######                  177
-  2026-10  ###############          362
-  2026-11  ######################   539
-  2026-12  ######################## 593
-
-güncellendi 2026-12-27 utc</pre>
-<!-- numbers:end -->
-
-<h2>upstream</h2>
-
-<p>başkalarının projelerine gönderdiğim pull request'ler:</p>
-
-<!-- upstream:start -->
-<ul>
-<li><a href="https://github.com/voidssx1/gosh/pull/20">voidssx1/gosh</a> — docs: update README for command lists, case, here-docs, and limits, merge edildi</li>
-<li><a href="https://github.com/voidssx1/gosh/pull/19">voidssx1/gosh</a> — feat(lexer): implement here-documents (&lt;&lt;EOF) and here-strings (&lt;&lt;&lt;), merge edildi</li>
-<li><a href="https://github.com/voidssx1/gosh/pull/18">voidssx1/gosh</a> — feat(parser): implement case ... esac statements, merge edildi</li>
-<li><a href="https://github.com/voidssx1/gosh/pull/17">voidssx1/gosh</a> — feat(expansion): extend arithmetic with bitwise, comparison, logical and ternary operators, merge edildi</li>
-<li><a href="https://github.com/1jehuang/jcode/pull/2132">1jehuang/jcode</a> — feat(provider): integrate Command Code via documented API and session-safe accounts, açık</li>
-<li><a href="https://github.com/HanaokaYuzu/Gemini-API/pull/347">HanaokaYuzu/Gemini-API</a> — Discover Gemini Web extended thinking mode, açık</li>
-<li><a href="https://github.com/routatic/proxy/pull/79">routatic/proxy</a> — fix: SSE streaming reliability — heartbeat race, idle watchdog, fast-path, e2e tests, merge edildi</li>
-<li><a href="https://github.com/routatic/proxy/pull/78">routatic/proxy</a> — Fix/anthropic tool format and fallback death spiral, kapalı</li>
-</ul>
-<!-- upstream:end -->
-
-<h2>iletişim</h2>
-
-<p>en iyisi e-posta: <a href="mailto:yusufalikaraca23@gmail.com">yusufalikaraca23@gmail.com</a>.<br>
-matrix @dawn_ll:matrix.org, discord ninetyninetyeight.</p>
-
-<hr>
-
-<footer><small>dil başına tek html dosyası. javascript yok, çerez yok, takipçi yok. sayıları bir cron job dolduruyor.</small></footer>
-
+<footer><p>tek sunucu, tek iş parçacığı. javascript yok, çerez yok. ziyaretler burada, anonim olarak sayılıyor. resim: metropolitan museum of art, kamu malı.</p></footer>
 </body>
 </html>

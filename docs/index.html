@@ -2,181 +2,90 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#fbf1c7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#282828" media="(prefers-color-scheme: dark)">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ddawnlll</title>
+<meta name="claude:search" content="Personal website of a programmer, in English and Turkish. A blue-green Chinese handscroll of a man watching geese unrolls as you scroll, above short notes, project lists and a year of contributions drawn as a ridge on malachite green.">
 <meta name="description" content="compilers, kernels, trading infra and agent tooling. based in türkiye.">
-<link rel="alternate" hreflang="en" href="https://ddawnlll.github.io/ddawnlll/">
-<link rel="alternate" hreflang="tr" href="https://ddawnlll.github.io/ddawnlll/tr/">
-<link rel="alternate" hreflang="x-default" href="https://ddawnlll.github.io/ddawnlll/">
-<style>
-:root {
-  color-scheme: light dark;
-  --bg: #fbf1c7; --fg: #3c3836; --muted: #7c6f64; --rule: #d5c4a1;
-  --link: #076678; --visited: #8f3f71; --accent: #af3a03; --code: #ebdbb2;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #282828; --fg: #ebdbb2; --muted: #a89984; --rule: #504945;
-    --link: #83a598; --visited: #d3869b; --accent: #fe8019; --code: #3c3836;
-  }
-}
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body {
-  max-width: 40em; margin: 0 auto;
-  padding: 1.5em max(1em, env(safe-area-inset-right)) 3em max(1em, env(safe-area-inset-left));
-  background: var(--bg); color: var(--fg);
-  font: 17px/1.6 Georgia, "Times New Roman", serif;
-  overflow-wrap: break-word;
-}
-a { color: var(--link); text-underline-offset: .15em; }
-a:visited { color: var(--visited); }
-a:hover { color: var(--accent); }
-h1 { font-size: 1.6em; margin: .2em 0 .6em; }
-h2 { font-size: 1em; margin: 2.2em 0 .6em; color: var(--accent); }
-hr { border: 0; border-top: 1px solid var(--rule); margin: 1.6em 0; }
-ul { padding-left: 1.3em; }
-li { margin: .35em 0; }
-pre, code, small { font: 14px/1.45 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
-pre { background: var(--code); padding: .8em 1em; overflow-x: auto; border-radius: 3px; }
-small { color: var(--muted); }
-nav { display: flex; flex-wrap: wrap; gap: .2em 1em; }
-nav a { padding: .35em 0; }
-.lang { float: right; font: 14px ui-monospace, Menlo, Consolas, monospace; }
-::selection { background: var(--accent); color: var(--bg); }
-@media (max-width: 30em) {
-  body { font-size: 16px; padding-top: 1em; }
-  pre, code, small { font-size: 12.5px; }
-  pre { margin-left: -.4em; margin-right: -.4em; }
-}
-@media print { body { background: #fff; color: #000; } a { color: #000; } }
-</style>
+<meta name="theme-color" content="#1b483d">
+<link rel="preload" href="alegreya-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<a class="lang" href="tr/" hreflang="tr" lang="tr">türkçe</a>
-
+<a class="skip" href="#main">skip to content</a>
+<header>
 <h1>ddawnlll</h1>
+<a href="tr/index.html" hreflang="tr" lang="tr">türkçe</a>
+</header>
 
-<p>i write code. compilers, kernels, trading infra, and the tools that sit between me and an ai agent. whatever rabbit hole i fall into that week.</p>
+<figure class="painting">
+<div class="scroll"><img src="geese.webp" srcset="geese-small.webp 2186w, geese.webp 3782w" sizes="max(260vh, 100vw)" width="3782" height="934" fetchpriority="high" alt="Blue-green handscroll. On the left, trees and a pavilion where a man in white leans on the railing; two geese swim on the open water in front of him; blue and green mountains stand on the far shore."></div>
+<figcaption>Qian Xuan, <cite>Wang Xizhi watching geese</cite>, around 1295. The story goes that Wang copied out the Daode Jing for a Daoist and took his geese as payment. This site is written in <a href="https://ddawnlll.dawnll.duckdns.org/out/c6f7fce2">Goose</a>.</figcaption>
+</figure>
 
-<p>based in türkiye. open to remote work or relocating (germany). turkish, english, some german.</p>
+<main id="main">
+<section class="who">
+<p class="intro">i write code. compilers, kernels, trading infra, and the tools that sit between me and an ai agent. whatever rabbit hole i fall into that week.</p>
+<p>based in türkiye. turkish, english, some german. open to remote work or relocating (germany). code is on <a href="https://github.com/ddawnlll">github</a> and <a href="https://codeberg.org/dawn_ll/">codeberg</a>, videos on <a href="https://youtube.com/@xfxpositions">youtube</a>.</p>
+</section>
 
-<nav>
-<a href="https://github.com/ddawnlll">github</a>
-<a href="https://codeberg.org/dawn_ll/">codeberg</a>
-<a href="https://youtube.com/@xfxpositions">youtube</a>
-<a href="mailto:yusufalikaraca23@gmail.com">email</a>
-</nav>
+<div class="pair">
+<section class="think">
+<h2>simple is good</h2>
+<p>wu wei is moving without forcing. do what fits a thing’s nature, and leave out what it does not need. simplicity is not a goal, it is the result of naturalness.</p>
+<p>in code that means less of it: few dependencies, low resource use, only as much complexity as needed. i learn this from <a href="https://ddawnlll.dawnll.duckdns.org/out/0b27fdb6">tiny c compiler</a>, <a href="https://ddawnlll.dawnll.duckdns.org/out/c9852d26">ponytail</a> and goose.</p>
+<p>also, flash models are always better than the “pro” ones.</p>
+<p>i wrote more about it in <a href="https://ddawnlll.dawnll.duckdns.org/writing/wu-wei/" hreflang="tr" lang="tr">sadelik iyidir</a>, in turkish.</p>
+</section>
 
-<hr>
-
-<h2>now</h2>
-
-<p>what i pushed to most recently:</p>
-
+<section>
+<h2>what i’m building</h2>
 <!-- now:start -->
-<ul>
-<li><a href="https://github.com/ddawnlll/trade">trade</a> — Binance USDT-M perpetuals research &amp; read-only paper-trading engine (Python &gt;=3.12, PyTorch). Zero live orders, zero API keys, sealed final slice. Phases 0-12 audited research with verified backtest parity. <small>python, 2026-12-26</small></li>
-<li><a href="https://github.com/ddawnlll/dolmetscher">dolmetscher</a> — Real-time German-to-Turkish subtitle overlay for Discord calls on Windows <small>swift, 2026-12-24</small></li>
-<li><a href="https://github.com/ddawnlll/pi-visualize">pi-visualize</a> — Rich terminal and browser visualizations for Pi and Pi-Bolt: charts, tables, progress, Mermaid, D2, LaTeX, SVG/HTML, images, artifacts, streaming fences. <small>typescript, 2026-12-23</small></li>
-<li><a href="https://github.com/ddawnlll/pi-vgui">pi-vgui</a> — Olive green and gold, straight out of 2004. A VGUI-inspired theme for the Pi coding agent. <small>2026-12-23</small></li>
-<li><a href="https://github.com/ddawnlll/pi-vgui-ember">pi-vgui-ember</a> — Olive green and gold, straight out of 2004. A VGUI-inspired theme for the Pi coding agent. <small>2026-12-23</small></li>
-<li><a href="https://github.com/ddawnlll/hokka-browser">hokka-browser</a> — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR <small>html, 2026-12-19</small></li>
+<ul class="now">
+<li><a href="https://github.com/ddawnlll/trade">trade</a> <span>research and paper trading for binance perpetuals. no live orders, no api keys.</span> <time datetime="2026-12-28">28 dec</time></li>
+<li><a href="https://github.com/ddawnlll/hokka-browser">hokka</a> <span>a web browser that is careful with ram.</span> <time datetime="2026-12-28">28 dec</time></li>
+<li><a href="https://github.com/ddawnlll/anttos">anttos</a> <span>a fork of reactos with source meant to be read.</span> <time datetime="2026-12-27">27 dec</time></li>
+<li><a href="https://github.com/ddawnlll/dolmetscher">dolmetscher</a> <span>live turkish subtitles for german discord calls.</span> <time datetime="2026-12-24">24 dec</time></li>
+<li><a href="https://github.com/ddawnlll/pi-visualize">pi-visualize</a> <span>charts, diagrams and latex inside the pi coding agent.</span> <time datetime="2026-12-23">23 dec</time></li>
+<li><a href="https://github.com/ddawnlll/pi-vgui">pi-vgui</a> <span>an olive green and gold theme for pi, straight out of 2004.</span> <time datetime="2026-12-23">23 dec</time></li>
 </ul>
 <!-- now:end -->
+</section>
+</div>
 
+<section>
 <h2>things i built</h2>
-
-<p>low level</p>
-<ul>
-<li><a href="https://codeberg.org/dawn_ll/hhcc">hhcc</a> — holy holy c compiler. python + llvmlite.</li>
-<li><a href="https://codeberg.org/dawn_ll/hapl">hapl</a> — a language where every computational entity is semantically related.</li>
-<li><a href="https://codeberg.org/dawn_ll/riscv-kernel-development-tutorials">risc-v kernel tutorials</a> — riscv64 kernel development, written up and on video.</li>
-<li><a href="https://codeberg.org/dawn_ll/templede">templede</a> — a wayland desktop environment.</li>
-<li><a href="https://codeberg.org/dawn_ll/quadcast2-linux-driver">qc2-linux</a> — usb backlight driver for the quadcast 2 microphone.</li>
-<li><a href="https://github.com/ddawnlll/raycord">raycord</a> — p2p desktop chat. rust, raylib, tokio.</li>
+<ul class="built">
+<li><a href="https://codeberg.org/dawn_ll/hhcc">hhcc</a> <span>holy holy c compiler. python and llvmlite.</span></li>
+<li><a href="https://codeberg.org/dawn_ll/hapl">hapl</a> <span>a language where every computational entity is semantically related.</span></li>
+<li><a href="https://codeberg.org/dawn_ll/riscv-kernel-development-tutorials">risc-v kernel</a> <span>riscv64 kernel development, written up and on video.</span></li>
+<li><a href="https://codeberg.org/dawn_ll/templede">templede</a> <span>a wayland desktop environment.</span></li>
+<li><a href="https://codeberg.org/dawn_ll/quadcast2-linux-driver">qc2-linux</a> <span>usb backlight driver for the quadcast 2 microphone.</span></li>
+<li><a href="https://github.com/ddawnlll/raycord">raycord</a> <span>p2p desktop chat. rust, raylib, tokio.</span></li>
+<li><a href="https://github.com/ddawnlll/praxis">praxis</a> <span>checks whether an ai coding agent actually finished the task.</span></li>
+<li><a href="https://github.com/ddawnlll/hephaestus">hephaestus</a> <span>improvement loop for any codebase, built on praxis.</span></li>
+<li><a href="https://github.com/ddawnlll/my-claude">my-claude</a> <span>claude agent client in go.</span></li>
+<li><a href="https://github.com/ddawnlll/v7-engine">v7-engine</a> <span>simulation, alpha discovery, rl policy critic, execution.</span></li>
+<li><a href="https://github.com/ddawnlll/quant-edge-lab">quant-edge-lab</a> <span>research lab for finding (or not finding) an edge.</span></li>
+<li><a href="https://github.com/ddawnlll/designforge">designforge</a> <span>url in, redesign blueprint out.</span></li>
+<li><a href="https://github.com/ddawnlll/gebzefiber2">gebzefiber</a> <span>site for a fiber-optic repair business.</span></li>
 </ul>
+<p class="up">i send patches to other people’s projects too: <a href="https://github.com/voidssx1/gosh/pull/19">here-documents</a> and <a href="https://github.com/voidssx1/gosh/pull/18">case statements</a> in gosh, <a href="https://github.com/routatic/proxy/pull/79">streaming fixes</a> in routatic/proxy, and a few in hub.</p>
+</section>
 
-<p>agent tooling</p>
-<ul>
-<li><a href="https://github.com/ddawnlll/praxis">praxis</a> — checks whether an ai coding agent actually finished the task.</li>
-<li><a href="https://github.com/ddawnlll/hephaestus">hephaestus</a> — improvement loop for any codebase, built on praxis.</li>
-<li><a href="https://github.com/ddawnlll/my-claude">my-claude</a> — claude agent client in go.</li>
-</ul>
+<section class="mail">
+<h2>write to me</h2>
+<p><a href="mailto:yusufalikaraca23@gmail.com">yusufalikaraca23@gmail.com</a></p>
+<p>matrix @dawn_ll:matrix.org, discord ninetyninetyeight</p>
+</section>
 
-<p>trading</p>
-<ul>
-<li><a href="https://github.com/ddawnlll/v7-engine">v7-engine</a> — simulation, alpha discovery, rl policy critic, execution.</li>
-<li><a href="https://github.com/ddawnlll/quant-edge-lab">quant-edge-lab</a> — research lab for finding (or not finding) an edge.</li>
-</ul>
+<section class="year">
+<h2>the year so far</h2>
+<p>2,794 contributions, week by week. quiet until june, tallest in the second week of july.</p>
+<svg viewBox="0 0 1000 300" preserveAspectRatio="none" role="img" aria-label="contributions per week, last 12 months"><path d="M0,300 L0,299 L20,300 L39,298 L59,296 L78,300 L98,300 L118,300 L137,300 L157,300 L176,300 L196,300 L216,299 L235,299 L255,299 L275,290 L294,289 L314,299 L333,298 L353,298 L373,299 L392,300 L412,299 L431,300 L451,300 L471,294 L490,205 L510,193 L529,10 L549,287 L569,300 L588,297 L608,246 L627,254 L647,158 L667,287 L686,275 L706,197 L725,298 L745,300 L765,293 L784,282 L804,151 L824,264 L843,237 L863,233 L882,97 L902,241 L922,236 L941,172 L961,61 L980,251 L1000,256 L1000,300Z"/></svg>
+<ol aria-hidden="true"><li>jan</li><li>feb</li><li>mar</li><li>apr</li><li>may</li><li>jun</li><li>jul</li><li>aug</li><li>sep</li><li>oct</li><li>nov</li><li>dec</li></ol>
+</section>
+</main>
 
-<p>web</p>
-<ul>
-<li><a href="https://github.com/ddawnlll/designforge">designforge</a> — url in, redesign blueprint out.</li>
-<li><a href="https://ddawnlll.github.io/gebzefiber2/">gebzefiber</a> — site for a fiber-optic repair business.</li>
-</ul>
-
-<h2>numbers</h2>
-
-<!-- numbers:start -->
-<pre>last 365 days
-  commits ................... 807
-  pull requests ............. 462
-  issues opened ............. 1,406
-  code reviews .............. 15
-  private contributions ..... 0
-
-all time
-  prs opened / merged ....... 462 / 346
-  issues resolved ........... 977
-  prs to other projects ..... 8 (5 merged)
-  public repos .............. 75
-
-contributions per month
-  2026-01                           10
-  2026-02                           0
-  2026-03                           3
-  2026-04  #                        31
-  2026-05                           8
-  2026-06  ######                   138
-  2026-07  ######################   555
-  2026-08  ##############           348
-  2026-09  #######                  177
-  2026-10  ###############          362
-  2026-11  ######################   539
-  2026-12  ######################## 593
-
-updated 2026-12-27 utc</pre>
-<!-- numbers:end -->
-
-<h2>upstream</h2>
-
-<p>pull requests i sent to other people's projects:</p>
-
-<!-- upstream:start -->
-<ul>
-<li><a href="https://github.com/voidssx1/gosh/pull/20">voidssx1/gosh</a> — docs: update README for command lists, case, here-docs, and limits, merged</li>
-<li><a href="https://github.com/voidssx1/gosh/pull/19">voidssx1/gosh</a> — feat(lexer): implement here-documents (&lt;&lt;EOF) and here-strings (&lt;&lt;&lt;), merged</li>
-<li><a href="https://github.com/voidssx1/gosh/pull/18">voidssx1/gosh</a> — feat(parser): implement case ... esac statements, merged</li>
-<li><a href="https://github.com/voidssx1/gosh/pull/17">voidssx1/gosh</a> — feat(expansion): extend arithmetic with bitwise, comparison, logical and ternary operators, merged</li>
-<li><a href="https://github.com/1jehuang/jcode/pull/2132">1jehuang/jcode</a> — feat(provider): integrate Command Code via documented API and session-safe accounts, open</li>
-<li><a href="https://github.com/HanaokaYuzu/Gemini-API/pull/347">HanaokaYuzu/Gemini-API</a> — Discover Gemini Web extended thinking mode, open</li>
-<li><a href="https://github.com/routatic/proxy/pull/79">routatic/proxy</a> — fix: SSE streaming reliability — heartbeat race, idle watchdog, fast-path, e2e tests, merged</li>
-<li><a href="https://github.com/routatic/proxy/pull/78">routatic/proxy</a> — Fix/anthropic tool format and fallback death spiral, closed</li>
-</ul>
-<!-- upstream:end -->
-
-<h2>contact</h2>
-
-<p>email is best: <a href="mailto:yusufalikaraca23@gmail.com">yusufalikaraca23@gmail.com</a>.<br>
-matrix @dawn_ll:matrix.org, discord ninetyninetyeight.</p>
-
-<hr>
-
-<footer><small>one html file per language. no javascript, no cookies, no trackers. numbers are filled in by a cron job.</small></footer>
-
+<footer><p>one server, one thread. no javascript, no cookies. visits are counted here, anonymously. painting: metropolitan museum of art, public domain.</p></footer>
 </body>
 </html>

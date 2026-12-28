@@ -214,14 +214,24 @@ def md(d):
     }
 
 
+MONTHS = {
+    "en": ["jan", "feb", "mar", "apr", "may", "jun",
+           "jul", "aug", "sep", "oct", "nov", "dec"],
+    "tr": ["oca", "şub", "mar", "nis", "may", "haz",
+           "tem", "ağu", "eyl", "eki", "kas", "ara"],
+}
+
+
 def h(d, lang="en"):
     e = html.escape
     t = LABELS[lang]
+    def fmt_date(iso):
+        _, m, day = iso.split("-")
+        return "%d %s" % (int(day), MONTHS[lang][int(m) - 1])
     now = "\n".join(
-        '<li><a href="%s">%s</a>%s <small>%s%s</small></li>' % (
-            e(r["url"]), e(r["name"]),
-            " — " + e(r["desc"]) if r["desc"] else "",
-            e(r["lang"].lower()) + ", " if r["lang"] else "", r["pushed"])
+        '<li><a href="%s">%s</a> <span>%s</span> <time datetime="%s">%s</time></li>' % (
+            e(r["url"]), e(r["name"]), e(r["desc"]),
+            e(r["pushed"]), e(fmt_date(r["pushed"])))
         for r in d["recent"])
     state_key = {"open": "open", "closed": "closed", "merged": "mergedst"}
     up = "\n".join(
@@ -232,7 +242,7 @@ def h(d, lang="en"):
     if not up:
         up = "<li>%s</li>" % ("nothing yet" if lang == "en" else "henüz yok")
     return {
-        "now": "<ul>\n" + now + "\n</ul>",
+        "now": '<ul class="now">\n' + now + "\n</ul>",
         "numbers": "<pre>" + e(ledger(d, lang)) + "</pre>",
         "upstream": "<ul>\n" + up + "\n</ul>",
     }
