@@ -10,12 +10,12 @@ website: [ddawnlll.dawnll.duckdns.org](https://ddawnlll.dawnll.duckdns.org/) · 
 what i pushed to most recently. public repos only, updated every night.
 
 <!-- now:start -->
-- `2026-12-26` [trade](https://github.com/ddawnlll/trade) — Binance USDT-M perpetuals research & read-only paper-trading engine (Python >=3.12, PyTorch). Zero live orders, zero API keys, sealed final slice. Phases 0-12 audited research with verified backtest parity. (python)
+- `2026-12-28` [trade](https://github.com/ddawnlll/trade) — Binance USDT-M perpetuals research & read-only paper-trading engine (Python >=3.12, PyTorch). Zero live orders, zero API keys, sealed final slice. Phases 0-12 audited research with verified backtest parity. (python)
+- `2026-12-28` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
 - `2026-12-24` [dolmetscher](https://github.com/ddawnlll/dolmetscher) — Real-time German-to-Turkish subtitle overlay for Discord calls on Windows (swift)
 - `2026-12-23` [pi-visualize](https://github.com/ddawnlll/pi-visualize) — Rich terminal and browser visualizations for Pi and Pi-Bolt: charts, tables, progress, Mermaid, D2, LaTeX, SVG/HTML, images, artifacts, streaming fences. (typescript)
 - `2026-12-23` [pi-vgui](https://github.com/ddawnlll/pi-vgui) — Olive green and gold, straight out of 2004. A VGUI-inspired theme for the Pi coding agent.
 - `2026-12-23` [pi-vgui-ember](https://github.com/ddawnlll/pi-vgui-ember) — Olive green and gold, straight out of 2004. A VGUI-inspired theme for the Pi coding agent.
-- `2026-12-19` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
 <!-- now:end -->
 
 ## numbers
@@ -25,17 +25,17 @@ counted by [a small python script](scripts/update.py) in this repo, not a widget
 <!-- numbers:start -->
 ```
 last 365 days
-  commits ................... 807
-  pull requests ............. 462
-  issues opened ............. 1,406
+  commits ................... 815
+  pull requests ............. 485
+  issues opened ............. 1,430
   code reviews .............. 15
   private contributions ..... 0
 
 all time
-  prs opened / merged ....... 462 / 346
-  issues resolved ........... 977
-  prs to other projects ..... 8 (5 merged)
-  public repos .............. 75
+  prs opened / merged ....... 485 / 351
+  issues resolved ........... 982
+  prs to other projects ..... 17 (5 merged)
+  public repos .............. 76
 
 contributions per month
   2026-01                           10
@@ -43,15 +43,15 @@ contributions per month
   2026-03                           3
   2026-04  #                        31
   2026-05                           8
-  2026-06  ######                   138
-  2026-07  ######################   555
-  2026-08  ##############           348
+  2026-06  #####                    138
+  2026-07  #####################    555
+  2026-08  #############            348
   2026-09  #######                  177
-  2026-10  ###############          362
-  2026-11  ######################   539
-  2026-12  ######################## 593
+  2026-10  #############            362
+  2026-11  ####################     539
+  2026-12  ######################## 649
 
-updated 2026-12-27 utc
+updated 2026-12-28 utc
 ```
 <!-- numbers:end -->
 
@@ -60,14 +60,16 @@ updated 2026-12-27 utc
 pull requests i sent to other people's projects:
 
 <!-- upstream:start -->
+- [johmaru/win32-goose](https://github.com/johmaru/win32-goose/pull/11) — feat: integrate core Win32 lanes (async_io, process_sec, system_admin, input_dev, print_font, shell_ole, crypto), open
+- [johmaru/win32-goose](https://github.com/johmaru/win32-goose/pull/10) — feat(crypto): BCrypt hash/random, DPAPI, cert stores, Credential Manager, open
+- [johmaru/win32-goose](https://github.com/johmaru/win32-goose/pull/9) — feat(shell_ole): OLE drop target, shell assoc/cmdline, UI Automation, IME, open
+- [johmaru/win32-goose](https://github.com/johmaru/win32-goose/pull/8) — feat(print_font): printers, fonts, compatible DCs + BitBlt/PatBlt, open
+- [johmaru/win32-goose](https://github.com/johmaru/win32-goose/pull/7) — feat(input_dev): low-level hooks, SendInput, raw/HID/touch/Bluetooth/camera enumeration, open
+- [johmaru/win32-goose](https://github.com/johmaru/win32-goose/pull/6) — feat(system_admin): SCM, event log, locale/timezone/version, Task Scheduler & WMI, open
+- [johmaru/win32-goose](https://github.com/johmaru/win32-goose/pull/5) — feat(process_sec): process memory/debug, jobs, tokens, ACL owner, open
+- [johmaru/win32-goose](https://github.com/johmaru/win32-goose/pull/4) — feat(async_io): sleeper threads, IOCP, overlapped file I/O, open
+- [johmaru/win32-goose](https://github.com/johmaru/win32-goose/pull/3) — ci: Windows Actions workflow (Goose v2026.6 build + test suite), open
 - [voidssx1/gosh](https://github.com/voidssx1/gosh/pull/20) — docs: update README for command lists, case, here-docs, and limits, merged
-- [voidssx1/gosh](https://github.com/voidssx1/gosh/pull/19) — feat(lexer): implement here-documents (<<EOF) and here-strings (<<<), merged
-- [voidssx1/gosh](https://github.com/voidssx1/gosh/pull/18) — feat(parser): implement case ... esac statements, merged
-- [voidssx1/gosh](https://github.com/voidssx1/gosh/pull/17) — feat(expansion): extend arithmetic with bitwise, comparison, logical and ternary operators, merged
-- [1jehuang/jcode](https://github.com/1jehuang/jcode/pull/2132) — feat(provider): integrate Command Code via documented API and session-safe accounts, open
-- [HanaokaYuzu/Gemini-API](https://github.com/HanaokaYuzu/Gemini-API/pull/347) — Discover Gemini Web extended thinking mode, open
-- [routatic/proxy](https://github.com/routatic/proxy/pull/79) — fix: SSE streaming reliability — heartbeat race, idle watchdog, fast-path, e2e tests, merged
-- [routatic/proxy](https://github.com/routatic/proxy/pull/78) — Fix/anthropic tool format and fallback death spiral, closed
 <!-- upstream:end -->
 
 ## things i built
