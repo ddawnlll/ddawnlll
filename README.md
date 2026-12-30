@@ -10,12 +10,12 @@ website: [ddawnlll.dawnll.duckdns.org](https://ddawnlll.dawnll.duckdns.org/) · 
 what i pushed to most recently. public repos only, updated every night.
 
 <!-- now:start -->
+- `2026-12-30` [hapl](https://github.com/ddawnlll/hapl) — HAPL (HOLY Abstractive Programming Language) compiler and language (rust)
+- `2026-12-30` [tetik2](https://github.com/ddawnlll/tetik2) (go)
 - `2026-12-29` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
 - `2026-12-29` [trade](https://github.com/ddawnlll/trade) — Binance USDT-M perpetuals research & read-only paper-trading engine (Python >=3.12, PyTorch). Zero live orders, zero API keys, sealed final slice. Phases 0-12 audited research with verified backtest parity. (python)
 - `2026-12-28` [bar](https://github.com/ddawnlll/bar) — Native Wayland panel, activity monitor, and settings utility in Goose and C (c)
 - `2026-12-24` [dolmetscher](https://github.com/ddawnlll/dolmetscher) — Real-time German-to-Turkish subtitle overlay for Discord calls on Windows (swift)
-- `2026-12-23` [tetik2](https://github.com/ddawnlll/tetik2) (go)
-- `2026-12-23` [pi-visualize](https://github.com/ddawnlll/pi-visualize) — Rich terminal and browser visualizations for Pi and Pi-Bolt: charts, tables, progress, Mermaid, D2, LaTeX, SVG/HTML, images, artifacts, streaming fences. (typescript)
 <!-- now:end -->
 
 ## numbers
@@ -25,17 +25,17 @@ counted by [a small python script](scripts/update.py) in this repo, not a widget
 <!-- numbers:start -->
 ```
 last 365 days
-  commits ................... 854
-  pull requests ............. 524
-  issues opened ............. 1,443
+  commits ................... 993
+  pull requests ............. 534
+  issues opened ............. 1,461
   code reviews .............. 15
   private contributions ..... 0
 
 all time
-  prs opened / merged ....... 524 / 385
-  issues resolved ........... 1,001
+  prs opened / merged ....... 534 / 399
+  issues resolved ........... 1,002
   prs to other projects ..... 17 (5 merged)
-  public repos .............. 77
+  public repos .............. 78
 
 contributions per month
   2026-01                           10
@@ -43,15 +43,15 @@ contributions per month
   2026-03                           3
   2026-04  #                        31
   2026-05                           8
-  2026-06  #####                    138
-  2026-07  ##################       555
-  2026-08  ############             348
-  2026-09  ######                   177
-  2026-10  ############             362
-  2026-11  ##################       557
-  2026-12  ######################## 723
+  2026-06  ####                     138
+  2026-07  ###############          555
+  2026-08  #########                348
+  2026-09  #####                    177
+  2026-10  ##########               362
+  2026-11  ###############          557
+  2026-12  ######################## 891
 
-updated 2026-12-29 utc
+updated 2026-12-30 utc
 ```
 <!-- numbers:end -->
 
