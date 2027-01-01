@@ -10,8 +10,8 @@ website: [ddawnlll.dawnll.duckdns.org](https://ddawnlll.dawnll.duckdns.org/) · 
 what i pushed to most recently. public repos only, updated every night.
 
 <!-- now:start -->
-- `2026-12-31` [tetik2](https://github.com/ddawnlll/tetik2) (go)
-- `2026-12-30` [hapl](https://github.com/ddawnlll/hapl) — HAPL (HOLY Abstractive Programming Language) compiler and language (c)
+- `2027-01-01` [tetik2](https://github.com/ddawnlll/tetik2) (go)
+- `2027-01-01` [hapl](https://github.com/ddawnlll/hapl) — HAPL (HOLY Abstractive Programming Language) compiler and language (c)
 - `2026-12-29` [hokka-browser](https://github.com/ddawnlll/hokka-browser) — Hokka — low-RAM web browser written in Goose with V8, Scene IR, and Semantic IR (html)
 - `2026-12-29` [trade](https://github.com/ddawnlll/trade) — Binance USDT-M perpetuals research & read-only paper-trading engine (Python >=3.12, PyTorch). Zero live orders, zero API keys, sealed final slice. Phases 0-12 audited research with verified backtest parity. (python)
 - `2026-12-28` [bar](https://github.com/ddawnlll/bar) — Native Wayland panel, activity monitor, and settings utility in Goose and C (c)
@@ -26,19 +26,18 @@ counted by [a small python script](scripts/update.py) in this repo, not a widget
 ```
 last 365 days
   commits ................... 1,001
-  pull requests ............. 535
+  pull requests ............. 537
   issues opened ............. 1,461
   code reviews .............. 15
   private contributions ..... 0
 
 all time
-  prs opened / merged ....... 535 / 399
+  prs opened / merged ....... 537 / 399
   issues resolved ........... 1,002
   prs to other projects ..... 17 (5 merged)
   public repos .............. 78
 
 contributions per month
-  2026-01                           10
   2026-02                           0
   2026-03                           3
   2026-04  #                        31
@@ -49,9 +48,10 @@ contributions per month
   2026-09  #####                    177
   2026-10  ##########               362
   2026-11  ###############          557
-  2026-12  ######################## 900
+  2026-12  ######################## 901
+  2027-01                           1
 
-updated 2026-12-31 utc
+updated 2027-01-01 utc
 ```
 <!-- numbers:end -->
 
